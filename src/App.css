@@ -1,0 +1,110 @@
+.App {
+  text-align: center;
+}
+.question-card {
+  background-color: gray;
+  padding: 16px;
+  margin: auto;
+  color: white;
+  border-radius: 16px;
+  width:80%;
+  height: auto;
+
+}
+
+.question-card.fade-out {
+  opacity: 0;
+}
+
+
+ul{
+  list-style: none;
+}
+
+li{
+  background-color: darkgray;
+  padding: 16px;
+  margin-top: 8px;
+  font-size: 20px;
+  border: solid white 3px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+li:hover {
+  background-color: black;
+}
+
+li.correct{
+  background-color: #4caf50;
+    color: white;
+}
+
+li.incorrect {
+  background-color: darkred;
+  color: white;
+}
+
+
+.question-text{
+  font-size: 24px;
+  color: darkblue;
+}
+
+.final-result{
+  background-color: gray;
+  padding: 16px;
+  margin: auto;
+  color: white;
+  border-radius: 16px;
+  width: 50%;
+  height: auto;
+  box-shadow: rgba(50, 50, 93, 0.25) 0 30 60 -12,
+  rgba(0, 0, 0, 0.3) 0 18 36 -18;
+  margin-top: 10px;
+}
+
+button{
+  background-color: red;
+  border:none;
+  border-radius: 24px;
+  padding: 10px 24px;
+  margin-top: 19px;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+progress {
+  width: 50%;
+  height: 20px;
+  background-color: #f3f3f3;
+  border-radius: 10px;
+  
+  margin-bottom: 30px;
+  transition: width 0.4s ease-out;
+  
+}
+
+
+progress::-webkit-progress-bar {
+  background-color: lightgray;
+  border-radius: 10px;
+}
+
+progress::-webkit-progress-value {
+  background-color: #4caf50;
+  border-radius: 10px;
+  transition: width 0.4s ease-out;
+}
+
+
+.progress-wrapper span {
+  margin-right: 2px;
+  font-weight: bold;
+}
+  
